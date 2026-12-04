@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#050505">
+  <meta name="description" content="Фейскульт — массаж лица и эстетика тела в Москве. Процедуры, фотографии и запись в Telegram.">
+  <title>Фейскульт — массаж лица и эстетика тела</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body><main class="page">
+  <header class="header"><a class="brand" href="./" aria-label="Фейскульт — главная"><strong>фейскульт</strong><span>массаж лица и эстетика тела</span></a>
+    <div class="contact-details"><a href="https://yandex.ru/maps/?text=Москва%2C%20улица%20Расплетина%2C%201" target="_blank" rel="noopener"><span class="symbol">⌾</span><span>Москва,<br>Расплетина, 1</span></a><div><span class="symbol">◷</span><span>Ежедневно<br>10:00 – 22:00</span></div><div class="contact-links"><span class="symbol phone-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.2 3.2 8.5 3l2 4.3-2.1 1.8c1.2 2.5 3.2 4.5 5.7 5.7l1.8-2.1 4.3 2-.2 3.3c-.1 1.2-1.1 2.1-2.3 2C10.7 19.5 4.4 13.2 3.2 5.5c-.2-1.2.7-2.2 2-2.3Z"/></svg></span><span><a href="tel:+79054555573">+7 905 455-55-73</a><br><a href="mailto:facekult@protonmail.com">facekult@protonmail.com</a></span></div></div>
+  </header>
+  <div class="actions"><span class="actions-note">Пространство заботы о лице, теле и душевном равновесии</span><a class="book" href="https://t.me/faceskul_bot">Записаться <span aria-hidden="true">→</span></a></div>
+  <section class="banners" aria-label="Процедуры и фотографии">
+    <div class="banner banner-procedures"><button type="button" class="banner-open" data-open="procedures-panel" aria-controls="procedures-panel" aria-expanded="false"><span>Процедуры</span><span class="circle" aria-hidden="true">→</span></button>
+      <section class="overlay procedure-overlay" id="procedures-panel" aria-label="Процедуры и цены" aria-hidden="true" inert>
+        <div class="overlay-head"><div><h2>Процедуры</h2><p class="panel-hint">Выберите направление</p></div><button type="button" class="close" data-close aria-label="Закрыть процедуры">×</button></div>
+        <div class="procedure-layout"><div class="category-grid" aria-label="Направления процедур">
+          <button type="button" class="category-card" data-category="face" aria-pressed="false"><span>Массаж лица</span><span class="category-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="category-card" data-category="body" aria-pressed="false"><span>Массаж тела</span><span class="category-arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="category-card" data-category="complex" aria-pressed="false"><span>Комплексы</span><span class="category-arrow" aria-hidden="true">→</span></button>
+        </div><div class="service-detail" id="service-detail" aria-live="polite" aria-hidden="true"><div class="service-items" id="service-items"></div></div></div>
+      </section>
+    </div>
+    <div class="banner banner-photos"><button type="button" class="banner-open" data-open="photos-panel" aria-controls="photos-panel" aria-expanded="false"><span>Фото</span><span class="circle" aria-hidden="true">→</span></button>
+      <section class="overlay photo-overlay" id="photos-panel" aria-label="Галерея фотографий" aria-hidden="true" inert><div class="overlay-head"><div><h2>Фото</h2><p class="panel-hint">Нажмите, чтобы посмотреть</p></div><div class="gallery-controls"><button type="button" id="previous" aria-label="Прокрутить фотографии назад">‹</button><span id="gallery-page" aria-live="polite"></span><button type="button" id="next" aria-label="Прокрутить фотографии вперёд">›</button><button type="button" class="close" data-close aria-label="Закрыть фотографии">×</button></div></div><div class="gallery-grid" id="gallery-grid"></div></section>
+    </div>
+  </section>
+  <section class="services" aria-label="Наши услуги"><div class="services-heading"><h1>Наши услуги</h1><p>Комплексные уходы для лица и тела,<br>которые подчёркивают естественную красоту</p></div><div class="service-list">
+    <article><div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="15" ry="18"/><path d="M16 21q2 2 4 0m8 0q2 2 4 0M19 30q5 5 10 0"/></svg></div><h2>Массаж лица</h2><p>Лифтинг, тонус<br>и естественное сияние</p></article>
+    <article><div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="14" rx="9" ry="4"/><ellipse cx="24" cy="24" rx="13" ry="5"/><ellipse cx="24" cy="35" rx="17" ry="6"/></svg></div><h2>Уходы для лица</h2><p>Глубокое очищение, увлажнение<br>и восстановление</p></article>
+    <article><div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 7c7 10-7 13-7 23 0 5 2 8 4 11M32 7c-7 10 7 13 7 23 0 5-2 8-4 11"/></svg></div><h2>Массаж тела</h2><p>Расслабление,<br>снятие напряжения и лёгкость</p></article>
+    <article><div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 18c6-7 12-7 18-3s11 5 16-1M7 30c6-7 12-7 18-3s11 5 16-1"/></svg></div><h2>Программы коррекции</h2><p>Моделирование силуэта<br>и упругость кожи</p></article>
+    <article><div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7c2 11 5 14 15 17-10 3-13 6-15 17-2-11-5-14-15-17C19 21 22 18 24 7Z"/></svg></div><h2>Комплексные ритуалы</h2><p>Индивидуальные программы<br>для лица и тела</p></article>
+    <article><div class="icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="21" width="32" height="20" rx="2"/><path d="M6 17h36v6H6zM24 17v24M24 17c-4-10-13-10-13-5 0 3 5 5 13 5Zm0 0c4-10 13-10 13-5 0 3-5 5-13 5Z"/></svg></div><h2>Много подарков</h2><p>За отзывы, в день рождения<br>и при записи моделью</p></article>
+  </div></section>
+</main><dialog id="lightbox" aria-label="Просмотр фотографии">
+  <div class="lightbox-frame">
+    <button type="button" id="lightbox-close" aria-label="Закрыть фотографию">×</button>
+    <button type="button" id="lightbox-prev" class="lightbox-arrow" aria-label="Предыдущая фотография">‹</button>
+    <div class="lightbox-image-area"><div class="lightbox-track" id="lightbox-track"></div></div>
+    <button type="button" id="lightbox-next" class="lightbox-arrow" aria-label="Следующая фотография">›</button>
+    <p id="lightbox-count" aria-live="polite"></p>
+  </div>
+</dialog></body></html>
