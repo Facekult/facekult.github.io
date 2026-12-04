@@ -59,7 +59,7 @@ categoryButtons.forEach(button => button.addEventListener('click', () => {
   panel.classList.add('has-selection');
 }));
 
-const photos = ['01-cabinet.webp', ...Array.from({ length: 18 }, (_, i) => `${String(i + 2).padStart(2, '0')}.webp`)].filter(photo => !['04.webp','09.webp','11.webp','13.webp'].includes(photo));
+const photos = ['01-cabinet.webp', ...Array.from({ length: 18 }, (_, i) => `${String(i + 2).padStart(2, '0')}.webp`)].filter(photo => !['04.webp','09.webp','11.webp','13.webp','15.webp'].includes(photo));
 const grid = document.getElementById('gallery-grid');
 const previous = document.getElementById('previous');
 const next = document.getElementById('next');
