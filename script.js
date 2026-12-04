@@ -6,6 +6,7 @@ const categories = {
   ],
   body: [
     ['Массаж тела', '1 час', '3 000 ₽'],
+    ['Массаж тела', '1,5 часа', '5 000 ₽'],
     ['Коррекция фигуры', '1 час', '3 500 ₽'],
   ],
   complex: [
@@ -48,7 +49,7 @@ categoryButtons.forEach(button => button.addEventListener('click', () => {
   }
   items.replaceChildren();
   categories[button.dataset.category].forEach(([name, time, price]) => {
-    const row = document.createElement('div'); row.className = 'service-row';
+    const row = document.createElement('a'); row.className = 'service-row'; row.href = 'https://t.me/faceskul_bot';
     const label = document.createElement('span'); label.textContent = name;
     const duration = document.createElement('small'); duration.textContent = time; label.append(duration);
     const cost = document.createElement('b'); cost.textContent = price;
@@ -58,7 +59,7 @@ categoryButtons.forEach(button => button.addEventListener('click', () => {
   panel.classList.add('has-selection');
 }));
 
-const photos = ['01-cabinet.webp', ...Array.from({ length: 18 }, (_, i) => `${String(i + 2).padStart(2, '0')}.webp`)];
+const photos = ['01-cabinet.webp', ...Array.from({ length: 18 }, (_, i) => `${String(i + 2).padStart(2, '0')}.webp`)].filter(photo => !['04.webp','09.webp','11.webp','13.webp'].includes(photo));
 const grid = document.getElementById('gallery-grid');
 const previous = document.getElementById('previous');
 const next = document.getElementById('next');
